@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-11-12T16:21:30.237Z",
+  "generated_at": "2026-12-18T14:12:53.635Z",
   "username": "VolodyaShchyrov",
   "has_incomplete_language_data": false,
   "repos": [
+    {
+      "id": 1374625991,
+      "name": "ITP_Projektantrag",
+      "description": "Das ist ein Repo für itp-projektantrag",
+      "language": "Java",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "updated_at": "2026-12-18T08:57:05Z",
+      "html_url": "https://github.com/VolodyaShchyrov/ITP_Projektantrag",
+      "languages_url": "https://api.github.com/repos/VolodyaShchyrov/ITP_Projektantrag/languages"
+    },
     {
       "id": 1270883174,
       "name": "VolodyaShchyrov",
@@ -62,18 +74,6 @@
       "updated_at": "2026-10-05T06:42:39Z",
       "html_url": "https://github.com/VolodyaShchyrov/linux-book",
       "languages_url": "https://api.github.com/repos/VolodyaShchyrov/linux-book/languages"
-    },
-    {
-      "id": 1374625991,
-      "name": "ITP_Projektantrag",
-      "description": "Das ist ein Repo für itp-projektantrag",
-      "language": null,
-      "fork": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "updated_at": "2026-10-02T09:14:14Z",
-      "html_url": "https://github.com/VolodyaShchyrov/ITP_Projektantrag",
-      "languages_url": "https://api.github.com/repos/VolodyaShchyrov/ITP_Projektantrag/languages"
     },
     {
       "id": 1386040160,
@@ -222,7 +222,9 @@
     ],
     "1280327039": [],
     "1372822374": [],
-    "1374625991": [],
+    "1374625991": [
+      "Java"
+    ],
     "1382064190": [],
     "1386040160": [
       "Java"
